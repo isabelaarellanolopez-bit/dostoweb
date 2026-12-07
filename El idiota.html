@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>El idiota</title>
+    <link type="text/css" rel="stylesheet" href="Estilos.css">
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="Encabezado">
+        <div id="Menu" style="text-align: center;">
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+          <h4 style=" text-align: center;" id="P"><a href="file:///D:/PAGINAS_ALPHA_ISABELA_ARELLANO%20-%20PERSONAL/Vida%20de%20Dostoyevski.html">Vida
+              y Obras</a><span style="color: #993399;"><span> &nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="file:///D:/PAGINAS_ALPHA_ISABELA_ARELLANO%20-%20PERSONAL/Los%20demonios.html"><span
+
+                    style="color: #0000ee;">Los Demonios</span></a> &nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="file:///D:/PAGINAS_ALPHA_ISABELA_ARELLANO%20-%20PERSONAL/Loa%20hermanos%20Karamazov.html"><span
+
+                    style="color: #0000ee;">Los Hermanos Karamazov</span></a>
+                &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; <a href="file:///D:/PAGINAS_ALPHA_ISABELA_ARELLANO%20-%20PERSONAL/El%20idiota.html">El
+                  Idiota</a> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; <a href="file:///D:/PAGINAS_ALPHA_ISABELA_ARELLANO%20-%20PERSONAL/Crimen%20y%20castigo.html">Crimen
+                  y Castigo</a> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; <a href="file:///D:/PAGINAS_ALPHA_ISABELA_ARELLANO%20-%20PERSONAL/Contacto.html">Contacto</a></span></span><span
+
+              style="color: #993399;"><span></span></span><span style="color: #993399;"><span
+
+                style="font-family: &quot;Bodoni Bd BT&quot;;"></span></span></h4>
+          <h4 style=" text-align: center;" id="P"><a href="index.html"></a><span
+
+              style="color: #993399;"><span><a href="contacto.html"></a></span></span><span
+
+              style="color: #993399;"><span></span></span><span style="color: #993399;"><span
+
+                style="font-family: &quot;Bodoni Bd BT&quot;;"></span></span></h4>
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+        </div>
+      </div>
+      <h1 class="MsoNormal">El idiota</h1>
+      <p class="MsoNormal">La siguiente novela importante de Dostoyevski, El
+        idiota (1868-69), representa su intento de describir a un hombre
+        perfectamente bueno de una manera que siga siendo psicológicamente
+        convincente, una tarea artística aparentemente imposible. Dostoyevski
+        creía que, si lo conseguía, demostraría que la bondad de Cristo es
+        realmente posible, y por ello la propia redacción de la obra se
+        convirtió en un intento de lo que podría llamarse una prueba novelística
+        del cristianismo.</p>
+      <p> </p>
+      <p class="MsoNormal">El héroe de la obra, el príncipe Myshkin, es en
+        efecto perfectamente generoso y tan inocente como para ser considerado
+        un idiota; sin embargo, también está dotado de una profunda perspicacia
+        psicológica. Desgraciadamente, su misma bondad parece traer el desastre
+        a todos los que conoce, incluso a la heroína de la novela, Nastasya
+        Filippovna, a la que desea salvar. Con una psicología
+        extraordinariamente compleja, ella acepta y a la vez desafía amargamente
+        el juicio que el mundo hace de ella como mujer caída.</p>
+      <p> </p>
+      <p class="MsoNormal">Ippolit, un joven rencoroso que se está muriendo de
+        tisis, ofrece brillantes meditaciones sobre el arte, sobre la muerte,
+        sobre el sinsentido de la muda naturaleza bruta y sobre la felicidad,
+        que, para él, es una cuestión del propio proceso de vivir. Colón,
+        explica, no fue feliz cuando descubrió América, sino mientras la
+        descubría.</p>
+      <div>
+        <!-- ESPACIO DE IMAGEN POR SUSTITUCIÓN (HOVER) -->
+        <div style="display: flex; justify-content: center; margin: 25px 0;">
+          <div class="contenedor-imagen-hover">
+            <!-- 1. Imagen principal (la que se ve por defecto) -->
+            <img class="img-principal" src="elidiota.png" alt="Proceso de Alimentos 1">
+            <!-- 2. Imagen secundaria (la que aparece al pasar el cursor) -->
+            <img class="img-hover" src="meme5.png" alt="Proceso de Alimentos 2">
+          </div>
+        </div>
+        <!-- FIN DEL ESPACIO DE IMAGEN -->
+        <span style="color: #740023;"><span style="font-family: &quot;Bodoni Bd BT&quot;,Georgia,serif;"></span></span><br>
+      </div>
+      <div id="Pie">Isabela Arellano López<br>
+        CECyTEZ plantel Lazaro Cardenas<br>
+        Animación Digital </div>
+    <!-- SECCIÓN DE REGISTRO DE USUARIO -->
+<section id="registro-usuario" class="caja-registro">
+  <!-- Vista cuando NO hay usuario registrado -->
+  <form id="form-registro" action="https://formspree.io/f/xgayebjb" method="POST">
+    <h3>Registro de visitante</h3>
+    <p>Ingresa tus datos para personalizar tu visita a la página sobre Dostoyevski:</p>
+    <div class="campos-registro">
+      <input type="text" id="nombre-usuario" name="Nombre" placeholder="Tu nombre completo" required>
+      <input type="email" id="correo-usuario" name="Correo" placeholder="Tu correo electrónico" required>
+      <button type="submit">Registrarme</button>
+    </div>
+  </form>
+
+  <!-- Vista cuando YA hay un usuario registrado -->
+  <div id="saludo-usuario" class="oculto">
+    <p>Bienvenido/a, <strong id="mostrar-nombre"></strong> (<span id="mostrar-correo"></span>)</p>
+    <button type="button" id="btn-cerrar-sesion">Cambiar usuario</button>
+  </div>
+</section>
+    </div>
+  <script src="registrousuario.js"></script>
+</body>
+</html>

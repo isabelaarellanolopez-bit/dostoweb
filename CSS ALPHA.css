@@ -1,0 +1,128 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  background-color: #fff5f8;
+  color: #4a3540;
+  line-height: 1.8;
+}
+
+.banner {
+  width: 100%;
+  height: 250px;
+  background-color: #e8a0b8;
+  background-image: linear-gradient(135deg, #e8a0b8, #f6c6d5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.banner h2 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 42px;
+  letter-spacing: 2px;
+  margin: 0px;
+}
+
+body > h1, body > h2, body > h3, body > p {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1 {
+  font-size: 42px;
+  text-align: center;
+  color: #9c4165;
+  margin-top: 30px;
+  margin-bottom: 45px;
+  padding-bottom: 15px;
+  border-bottom: 4px solid #e8a0b8;
+  font-family: "Lobster";
+}
+
+h2 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 28px;
+  color: #a9476c;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  padding: 12px 18px;
+  border-left: 7px solid #d77d9d;
+  background-color: #fde5ed;
+  border-radius: 0px 10px 10px 0px;
+}
+
+h3 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 22px;
+  color: #b85b7d;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #efb6c9;
+}
+
+p {
+  font-size: 17px;
+  text-align: justify;
+  margin-top: 0px;
+  margin-bottom: 25px;
+  padding: 0px 10px;
+}
+
+h2 + p::first-letter {
+  font-size: 38px;
+  font-weight: bold;
+  color: #c45b80;
+  float: left;
+  line-height: 0.9;
+  margin-right: 7px;
+}
+
+h2:not(:first-of-type) {
+  margin-top: 65px;
+}
+
+h2:hover {
+  background-color: #f9d4e1;
+transition: all 0.3s ease 0s;
+}
+
+@media ( max-width : 700px ) {
+  .banner {
+    height: 180px;
+  }
+  .banner h2 {
+    font-size: 30px;
+  }
+  h1 {
+    font-size: 32px;
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+  h2 {
+    font-size: 24px;
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+  h3 {
+    font-size: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+  p {
+    font-size: 16px;
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+}
+
+span {
+  color: #c80207;
+  background-color: #ffff66;
+  font-family: "Lobster";
+}
+
